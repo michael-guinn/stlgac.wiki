@@ -1,3 +1,1 @@
-
-***
-Michael Guinn
+&copy; 2018 Saint Louis Gaelic Athletic Club
