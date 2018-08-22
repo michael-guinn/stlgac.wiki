@@ -1,2 +1,2 @@
 # St. Louis Gaelic Athletic Club Website
-* Requirements
+* [Requirements](https://github.com/michael-guinn/stlgac/wiki/Requirements)
